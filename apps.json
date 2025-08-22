@@ -1,9 +1,9 @@
 [
     {
-        "name": "Test App 1",
-        "version": "1.0.2",
-        "description": "Test. Change",
-        "merge_url": ""
+        "name": "Fake MAX Messenger",
+        "version": "1.0",
+        "description": "Fake application of the Russian messenger MAX. (debug)",
+        "merge_url": "http://raw.githubusercontent.com/rubber-lts/chocolate_server/main/merge_apks/fake-max_debug.apk"
     },
     {
         "name": "Test App 2",
